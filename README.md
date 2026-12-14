@@ -5,7 +5,7 @@
 <h1>Lucas Carvalho de Medeiros 🤘</h1>
 <p><strong>Game Dev & XR | Desenvolvedor Web Full Stack</strong></p>
 <p>
-  <a href="https://lucas-carvalho-game-xr.drigermonstro.chatgpt.site"><strong>🎮 Portfólio de Games & XR</strong></a>
+  <a href="https://portfolio-game-dev-nu.vercel.app/"><strong>🎮 Portfólio de Games & XR</strong></a>
   ·
   <a href="https://www.linkedin.com/in/kuytinho/"><strong>LinkedIn</strong></a>
 </p>
